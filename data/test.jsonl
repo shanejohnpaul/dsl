@@ -1,0 +1,300 @@
+{"input": "Tell me the status of my flight from berlin to london?", "output": "CMD(status,from=berlin,to=london)", "is_noisy": false}
+{"input": "what's happening with london to berlun? uh", "output": "CMD(status,from=london,to=berlin)", "is_noisy": true}
+{"input": "Hi abort trip berlin to rome scheduled monday!", "output": "CMD(cancel,from=berlin,to=rome,date=monday)", "is_noisy": false}
+{"input": "Cancel my flight from rome to betrlin for monday.", "output": "CMD(cancel,from=rome,to=berlin,date=monday)", "is_noisy": true}
+{"input": "Delete my flight from rome to berlin monday.", "output": "CMD(cancel,from=rome,to=berlin,date=monday)", "is_noisy": false}
+{"input": "delete trip london to berlin", "output": "CMD(cancel,from=london,to=berlin)", "is_noisy": true}
+{"input": "i want to rremve my flight berlin to londn", "output": "CMD(cancel,from=berlin,to=london)", "is_noisy": true}
+{"input": "Find a flight to paris from berlin", "output": "CMD(book,from=berlin,to=paris)", "is_noisy": false}
+{"input": "Cancel the booking from berlin to paris", "output": "CMD(cancel,from=berlin,to=paris)", "is_noisy": false}
+{"input": "Actually i need arrange a ticket from berlin to paris economy.", "output": "CMD(book,from=berlin,to=paris,class=economy)", "is_noisy": false}
+{"input": "Check the status of flight london to berlin tomorrow", "output": "CMD(status,from=london,to=berlin,date=tomorrow)", "is_noisy": false}
+{"input": "Check the status of my flight from paris to london for tomorrow?", "output": "CMD(status,from=paris,to=london,date=tomorrow)", "is_noisy": false}
+{"input": "I want to cancel my flight london to berlin for today.", "output": "CMD(cancel,from=london,to=berlin,date=today)", "is_noisy": false}
+{"input": "Can you find a ride to rome from london", "output": "CMD(book,from=london,to=rome)", "is_noisy": false}
+{"input": "Hi london to rome find a ride monday.", "output": "CMD(book,from=london,to=rome,date=monday)", "is_noisy": false}
+{"input": "Reserve a ride to berlin from london monday economy", "output": "CMD(book,from=london,to=berlin,date=monday,class=economy)", "is_noisy": false}
+{"input": "I wnat to gind a trip to berlin rfom london in economy", "output": "CMD(book,from=london,to=berlin,class=economy)", "is_noisy": true}
+{"input": "i'd like to off my flight um from berlin to rome on tomorrow", "output": "CMD(cancel,from=berlin,to=rome,date=tomorrow)", "is_noisy": true}
+{"input": "Delete my flight from london to berlin today", "output": "CMD(cancel,from=london,to=berlin,date=today)", "is_noisy": true}
+{"input": "Call off the booking from rome to berlin.", "output": "CMD(cancel,from=rome,to=berlin)", "is_noisy": false}
+{"input": "What's happening with flight london to rome on tomorrow?", "output": "CMD(status,from=london,to=rome,date=tomorrow)", "is_noisy": false}
+{"input": "What's happening with flight paris to rome scheduled tomorrow?", "output": "CMD(status,from=paris,to=rome,date=tomorrow)", "is_noisy": false}
+{"input": "I want to abort my flight berlin to rome monday.", "output": "CMD(cancel,from=berlin,to=rome,date=monday)", "is_noisy": false}
+{"input": "Hey what's the status of my flight from paris to london?", "output": "CMD(status,from=paris,to=london)", "is_noisy": false}
+{"input": "what's actually happening wtih paei to london leaving today?", "output": "CMD(status,from=paris,to=london,date=today)", "is_noisy": true}
+{"input": "Berlin to rome arrange a ride", "output": "CMD(book,from=berlin,to=rome)", "is_noisy": false}
+{"input": "Can you delete my flight from paris to berlin!", "output": "CMD(cancel,from=paris,to=berlin)", "is_noisy": false}
+{"input": "check the status of my flight so from rome to paris scheduled tomorrow?", "output": "CMD(status,from=rome,to=paris,date=tomorrow)", "is_noisy": true}
+{"input": "Could you call off the booking from paris to london!", "output": "CMD(cancel,from=paris,to=london)", "is_noisy": false}
+{"input": "I need to what's happening with flight rome to london scheduled tomorrow?", "output": "CMD(status,from=rome,to=london,date=tomorrow)", "is_noisy": false}
+{"input": "i want to um aboet flight lojnon to pakirs.", "output": "CMD(cancel,from=london,to=paris)", "is_noisy": true}
+{"input": "What's going on with flight london to paris?", "output": "CMD(status,from=london,to=paris)", "is_noisy": false}
+{"input": "Actually what's the status of flight rome to berlin?", "output": "CMD(status,from=rome,to=berlin)", "is_noisy": false}
+{"input": "Arrange flight from london to uh paris scheduled tomorrow economy ticket!", "output": "CMD(book,from=london,to=paris,date=tomorrow,class=economy)", "is_noisy": true}
+{"input": "Cancel trip paris to rome scheduled tomorrow", "output": "CMD(cancel,from=paris,to=rome,date=tomorrow)", "is_noisy": false}
+{"input": "Please delete my flight from berlin to paris scheduled today!", "output": "CMD(cancel,from=berlin,to=paris,date=today)", "is_noisy": false}
+{"input": "Hi i want to know about flight berlin to rome", "output": "CMD(status,from=berlin,to=rome)", "is_noisy": false}
+{"input": "i want hey to abort my flight bekrin to pairs monady", "output": "CMD(cancel,from=berlin,to=paris,date=monday)", "is_noisy": true}
+{"input": "check the status of my from paris please to rome?", "output": "CMD(status,from=paris,to=rome)", "is_noisy": true}
+{"input": "Tell me the status of flight rome to berlin?", "output": "CMD(status,from=rome,to=berlin)", "is_noisy": false}
+{"input": "rell me sagus of flight so aris to eome?", "output": "CMD(status,from=paris,to=rome)", "is_noisy": true}
+{"input": "I want to call off my flight london to paris", "output": "CMD(cancel,from=london,to=paris)", "is_noisy": false}
+{"input": "wnt to know agbout just FLIGHT london to berlin", "output": "CMD(status,from=london,to=berlin)", "is_noisy": true}
+{"input": "Hi i want to abort my flight berlin to paris on monday", "output": "CMD(cancel,from=berlin,to=paris,date=monday)", "is_noisy": false}
+{"input": "What's going on with flight paris to berlin on tomorrow?", "output": "CMD(status,from=paris,to=berlin,date=tomorrow)", "is_noisy": false}
+{"input": "Check the status of my flight from rome to london?", "output": "CMD(status,from=rome,to=london)", "is_noisy": false}
+{"input": "Give me the update on flight rome to london scheduled monday?", "output": "CMD(status,from=rome,to=london,date=monday)", "is_noisy": false}
+{"input": "Check the status of flight rome to paris monday?", "output": "CMD(status,from=rome,to=paris,date=monday)", "is_noisy": false}
+{"input": "Geft siomeghing from rome to berlin um", "output": "CMD(book,from=rome,to=berlin)", "is_noisy": true}
+{"input": "What's the uh status of flight rome to london FOR tomorrow", "output": "CMD(status,from=rome,to=london,date=tomorrow)", "is_noisy": true}
+{"input": "Cancel trip rome to berlin leaving today", "output": "CMD(cancel,from=rome,to=berlin,date=today)", "is_noisy": false}
+{"input": "Book a ticket to berlin from london", "output": "CMD(book,from=london,to=berlin)", "is_noisy": false}
+{"input": "I need schedule a ticket from berlin to rome on monday!", "output": "CMD(book,from=berlin,to=rome,date=monday)", "is_noisy": false}
+{"input": "I want to remove my flight paris to rome", "output": "CMD(cancel,from=paris,to=rome)", "is_noisy": false}
+{"input": "Stop trip rome to paris.", "output": "CMD(cancel,from=rome,to=paris)", "is_noisy": false}
+{"input": "What's going on with my flight from paris to rome", "output": "CMD(status,from=paris,to=rome)", "is_noisy": false}
+{"input": "what's happneing with flight paris to rome scheduled just monday?", "output": "CMD(status,from=paris,to=rome,date=monday)", "is_noisy": true}
+{"input": "Call off trip paris to rome scheduled tomorrow", "output": "CMD(cancel,from=paris,to=rome,date=tomorrow)", "is_noisy": false}
+{"input": "I need a flight from rome to berlin tomorrow.", "output": "CMD(book,from=rome,to=berlin,date=tomorrow)", "is_noisy": true}
+{"input": "What's happening with flight rome to paris tomorrow", "output": "CMD(status,from=rome,to=paris,date=tomorrow)", "is_noisy": false}
+{"input": "remove trip rome to berlin leaving like", "output": "CMD(cancel,from=rome,to=berlin,date=tomorrow)", "is_noisy": true}
+{"input": "Book a TRIP from berlin to paris tomorrow.", "output": "CMD(book,from=berlin,to=paris,date=tomorrow)", "is_noisy": true}
+{"input": "Stop my flight from london to rome.", "output": "CMD(cancel,from=london,to=rome)", "is_noisy": false}
+{"input": "Could you arrange a flight from paris to berlin", "output": "CMD(book,from=paris,to=berlin)", "is_noisy": false}
+{"input": "hi find ride to paris from berlin actually in economy class", "output": "CMD(book,from=berlin,to=paris,class=economy)", "is_noisy": true}
+{"input": "I need to abort my flight from paris to rome", "output": "CMD(cancel,from=paris,to=rome)", "is_noisy": false}
+{"input": "Can you stop the booking from berlin to paris leaving monday", "output": "CMD(cancel,from=berlin,to=paris,date=monday)", "is_noisy": false}
+{"input": "I want to know about flight paris to rome scheduled today?", "output": "CMD(status,from=paris,to=rome,date=today)", "is_noisy": false}
+{"input": "I need book a ticket from rome to paris on monday business seat", "output": "CMD(book,from=rome,to=paris,date=monday,class=business)", "is_noisy": false}
+{"input": "I want to know about flight london to berlin leaving monday?", "output": "CMD(status,from=london,to=berlin,date=monday)", "is_noisy": false}
+{"input": "what's happening uh with flight betlin to rome today?", "output": "CMD(status,from=berlin,to=rome,date=today)", "is_noisy": true}
+{"input": "Could you book a flight to berlin from rome economy ticket.", "output": "CMD(book,from=rome,to=berlin,class=economy)", "is_noisy": false}
+{"input": "Hey what's happening with flight rome to berlin", "output": "CMD(status,from=rome,to=berlin)", "is_noisy": false}
+{"input": "I want to call off my flight london to berlin", "output": "CMD(cancel,from=london,to=berlin)", "is_noisy": false}
+{"input": "I want to delete my flight berlin to paris scheduled tomorrow", "output": "CMD(cancel,from=berlin,to=paris,date=tomorrow)", "is_noisy": false}
+{"input": "I need book a flight from rome to london today business ticket.", "output": "CMD(book,from=rome,to=london,date=today,class=business)", "is_noisy": false}
+{"input": "Check the status of flight berlin to london?", "output": "CMD(status,from=berlin,to=london)", "is_noisy": false}
+{"input": "What's the status of my flight from london to berlin?", "output": "CMD(status,from=london,to=berlin)", "is_noisy": false}
+{"input": "I need arrange a ticket from rome to hey london economy TICKET", "output": "CMD(book,from=rome,to=london,class=economy)", "is_noisy": true}
+{"input": "What's happening with flight berlin to london leaving monday", "output": "CMD(status,from=berlin,to=london,date=monday)", "is_noisy": false}
+{"input": "What's happening with flight london to paris", "output": "CMD(status,from=london,to=paris)", "is_noisy": false}
+{"input": "What's going on with flight paris to berlin on monday?", "output": "CMD(status,from=paris,to=berlin,date=monday)", "is_noisy": false}
+{"input": "I want to what's happening with flight paris to berlin?", "output": "CMD(status,from=paris,to=berlin)", "is_noisy": false}
+{"input": "I want to know about flight berlin to paris on today", "output": "CMD(status,from=berlin,to=paris,date=today)", "is_noisy": false}
+{"input": "Hey i want to know about flight berlin to rome scheduled today?", "output": "CMD(status,from=berlin,to=rome,date=today)", "is_noisy": false}
+{"input": "Book a trip from paris to berlin scheduled tomorrow economy.", "output": "CMD(book,from=paris,to=berlin,date=tomorrow,class=economy)", "is_noisy": false}
+{"input": "stop rrip llndon to berlin olease", "output": "CMD(cancel,from=london,to=berlin)", "is_noisy": true}
+{"input": "I want to aborft my um FLIGHT berlin to paris!", "output": "CMD(cancel,from=berlin,to=paris)", "is_noisy": true}
+{"input": "Could you abort my flight from berlin to paris leaving tomorrow.", "output": "CMD(cancel,from=berlin,to=paris,date=tomorrow)", "is_noisy": false}
+{"input": "I need arrange a flight from paris to rome today!", "output": "CMD(book,from=paris,to=rome,date=today)", "is_noisy": false}
+{"input": "Give me the update on flight london to berlin tomorrow?", "output": "CMD(status,from=london,to=berlin,date=tomorrow)", "is_noisy": false}
+{"input": "elete FLIGH frim london um to rome", "output": "CMD(cancel,from=london,to=rome)", "is_noisy": true}
+{"input": "Abort the booking from rome to paris leaving tomorrow", "output": "CMD(cancel,from=rome,to=paris,date=tomorrow)", "is_noisy": false}
+{"input": "Arrange something from paris to london!", "output": "CMD(book,from=paris,to=london)", "is_noisy": false}
+{"input": "i'd just like to my flight fdro parsi to berlin", "output": "CMD(cancel,from=paris,to=berlin)", "is_noisy": true}
+{"input": "book a ticket to berlin from paris business.", "output": "CMD(book,from=paris,to=berlin,class=business)", "is_noisy": true}
+{"input": "I'd like to i want to delete my flight paris to london on today", "output": "CMD(cancel,from=paris,to=london,date=today)", "is_noisy": false}
+{"input": "Stop trip berlin to rome leaving tomorrow", "output": "CMD(cancel,from=berlin,to=rome,date=tomorrow)", "is_noisy": false}
+{"input": "Rome to berlin book a ride on today business!", "output": "CMD(book,from=rome,to=berlin,date=today,class=business)", "is_noisy": false}
+{"input": "Abort trip paris to rome scheduled monday.", "output": "CMD(cancel,from=paris,to=rome,date=monday)", "is_noisy": false}
+{"input": "Hi i need reserve a flight from berlin to paris today in economy class.", "output": "CMD(book,from=berlin,to=paris,date=today,class=economy)", "is_noisy": false}
+{"input": "stop the booking london to like rome on today", "output": "CMD(cancel,from=london,to=rome,date=today)", "is_noisy": true}
+{"input": "Actually i want to stop my flight london to berlin for monday.", "output": "CMD(cancel,from=london,to=berlin,date=monday)", "is_noisy": false}
+{"input": "What's the status of my FLIGHT from london to paris for today?", "output": "CMD(status,from=london,to=paris,date=today)", "is_noisy": true}
+{"input": "Delete trip berlin to rome for tomorrow", "output": "CMD(cancel,from=berlin,to=rome,date=tomorrow)", "is_noisy": false}
+{"input": "I want to stop my flight berlin to paris", "output": "CMD(cancel,from=berlin,to=paris)", "is_noisy": false}
+{"input": "CALL trip erlih to romwe tomorrow. um", "output": "CMD(cancel,from=berlin,to=rome,date=tomorrow)", "is_noisy": true}
+{"input": "Can you stop trip paris to rome", "output": "CMD(cancel,from=paris,to=rome)", "is_noisy": false}
+{"input": "Any update ON my from london um to berljn?", "output": "CMD(status,from=london,to=berlin)", "is_noisy": true}
+{"input": "Could you abort trip london to paris today.", "output": "CMD(cancel,from=london,to=paris,date=today)", "is_noisy": false}
+{"input": "Actually i want to know about flight paris to london scheduled today", "output": "CMD(status,from=paris,to=london,date=today)", "is_noisy": false}
+{"input": "I need book a trip from rome to berlin today", "output": "CMD(book,from=rome,to=berlin,date=today)", "is_noisy": false}
+{"input": "What's happening with flight berlin to london scheduled today?", "output": "CMD(status,from=berlin,to=london,date=today)", "is_noisy": false}
+{"input": "Hey rome to berlin arrange a ticket", "output": "CMD(book,from=rome,to=berlin)", "is_noisy": false}
+{"input": "Could you tell me the status of my flight from paris to berlin?", "output": "CMD(status,from=paris,to=berlin)", "is_noisy": false}
+{"input": "I want to know about flight berlin to london scheduled today", "output": "CMD(status,from=berlin,to=london,date=today)", "is_noisy": false}
+{"input": "Find a ticket to london from berlin monday", "output": "CMD(book,from=berlin,to=london,date=monday)", "is_noisy": false}
+{"input": "I want to cancel MY flight berlin to london", "output": "CMD(cancel,from=berlin,to=london)", "is_noisy": true}
+{"input": "Delete the booking from paris to rome!", "output": "CMD(cancel,from=paris,to=rome)", "is_noisy": false}
+{"input": "I need find a from london to lparis economy", "output": "CMD(book,from=london,to=paris,class=economy)", "is_noisy": true}
+{"input": "Get something from london to rome scheduled today in business class", "output": "CMD(book,from=london,to=rome,date=today,class=business)", "is_noisy": false}
+{"input": "Could lpondon to rome find a ticket please on tomorrow", "output": "CMD(book,from=london,to=rome,date=tomorrow)", "is_noisy": true}
+{"input": "Cancel my flight froj london to troe scheduled HEY monday.", "output": "CMD(cancel,from=london,to=rome,date=monday)", "is_noisy": true}
+{"input": "I want to delete my flight eome to berlin leaving monday", "output": "CMD(cancel,from=rome,to=berlin,date=monday)", "is_noisy": true}
+{"input": "Call off flight from london to rome for tomorrow", "output": "CMD(cancel,from=london,to=rome,date=tomorrow)", "is_noisy": true}
+{"input": "Hey remove my flight from berlin to paris!", "output": "CMD(cancel,from=berlin,to=paris)", "is_noisy": false}
+{"input": "Can you any update on flight london to berlin?", "output": "CMD(status,from=london,to=berlin)", "is_noisy": false}
+{"input": "Reserve a from rome to berlin", "output": "CMD(book,from=rome,to=berlin)", "is_noisy": true}
+{"input": "I need to abort my flight from london to rome", "output": "CMD(cancel,from=london,to=rome)", "is_noisy": false}
+{"input": "I want to abort my flight rome to paris", "output": "CMD(cancel,from=rome,to=paris)", "is_noisy": false}
+{"input": "Actually find a flight from rome to berlin tomorrow business", "output": "CMD(book,from=rome,to=berlin,date=tomorrow,class=business)", "is_noisy": false}
+{"input": "Actually london to rome book a ticket for monday in business class", "output": "CMD(book,from=london,to=rome,date=monday,class=business)", "is_noisy": false}
+{"input": "London to rome book a ride on monday business ticket.", "output": "CMD(book,from=london,to=rome,date=monday,class=business)", "is_noisy": false}
+{"input": "Stop trip berlin to paris", "output": "CMD(cancel,from=berlin,to=paris)", "is_noisy": false}
+{"input": "I to know about flight paris to london leaving today?", "output": "CMD(status,from=paris,to=london,date=today)", "is_noisy": true}
+{"input": "Reserve a ride to rome from berlin leaving today business.", "output": "CMD(book,from=berlin,to=rome,date=today,class=business)", "is_noisy": false}
+{"input": "Actually find flight to rome from paris today economy", "output": "CMD(book,from=paris,to=rome,date=today,class=economy)", "is_noisy": true}
+{"input": "want to just know aout flight berlin to rome", "output": "CMD(status,from=berlin,to=rome)", "is_noisy": true}
+{"input": "What's happening with flight rome to london", "output": "CMD(status,from=rome,to=london)", "is_noisy": false}
+{"input": "Givre me the updqate flight london to pais leaving tomofrrow", "output": "CMD(status,from=london,to=paris,date=tomorrow)", "is_noisy": true}
+{"input": "what's going on uh with flight london to paris?", "output": "CMD(status,from=london,to=paris)", "is_noisy": true}
+{"input": "Cancel the booking from paris to london!", "output": "CMD(cancel,from=paris,to=london)", "is_noisy": false}
+{"input": "London to rome book a ticket", "output": "CMD(book,from=london,to=rome)", "is_noisy": false}
+{"input": "Hey arrange something from rome to paris in economy class", "output": "CMD(book,from=rome,to=paris,class=economy)", "is_noisy": false}
+{"input": "actually rom to pais schedule lkie ticket.", "output": "CMD(book,from=rome,to=paris)", "is_noisy": true}
+{"input": "Hi i want to know about flight london to rome leaving monday?", "output": "CMD(status,from=london,to=rome,date=monday)", "is_noisy": false}
+{"input": "Hey i need book a ticket from rome to berlin business ticket", "output": "CMD(book,from=rome,to=berlin,class=business)", "is_noisy": false}
+{"input": "Book SOMETHING from like london to rome today", "output": "CMD(book,from=london,to=rome,date=today)", "is_noisy": true}
+{"input": "i WANT to know about flight berlin to apris?", "output": "CMD(status,from=berlin,to=paris)", "is_noisy": true}
+{"input": "Could you i want to know about flight rome to paris?", "output": "CMD(status,from=rome,to=paris)", "is_noisy": false}
+{"input": "Remove my flight from berlin to paris monday.", "output": "CMD(cancel,from=berlin,to=paris,date=monday)", "is_noisy": false}
+{"input": "Find something from paris to london", "output": "CMD(book,from=paris,to=london)", "is_noisy": false}
+{"input": "Can you check the status of flight london to paris leaving tomorrow", "output": "CMD(status,from=london,to=paris,date=tomorrow)", "is_noisy": false}
+{"input": "Find a flight to rome from london for today", "output": "CMD(book,from=london,to=rome,date=today)", "is_noisy": false}
+{"input": "Please find actually something from berlin to london economy ticket!", "output": "CMD(book,from=berlin,to=london,class=economy)", "is_noisy": true}
+{"input": "i want to delete my flight paris to berlin", "output": "CMD(cancel,from=paris,to=berlin)", "is_noisy": true}
+{"input": "Can you i want to delete my flight berlin to paris.", "output": "CMD(cancel,from=berlin,to=paris)", "is_noisy": false}
+{"input": "Hey abort my flight from london to paris for today", "output": "CMD(cancel,from=london,to=paris,date=today)", "is_noisy": false}
+{"input": "Can you call off my flight from paris to london for tomorrow", "output": "CMD(cancel,from=paris,to=london,date=tomorrow)", "is_noisy": false}
+{"input": "Could you get a ticket to paris from london", "output": "CMD(book,from=london,to=paris)", "is_noisy": false}
+{"input": "Check the status of flight paris to rome scheduled today?", "output": "CMD(status,from=paris,to=rome,date=today)", "is_noisy": false}
+{"input": "I need to london to paris find a ride on tomorrow!", "output": "CMD(book,from=london,to=paris,date=tomorrow)", "is_noisy": false}
+{"input": "Get a ticket to rome from paris economy seat.", "output": "CMD(book,from=paris,to=rome,class=economy)", "is_noisy": false}
+{"input": "cancel please trip berlin to london toady", "output": "CMD(cancel,from=berlin,to=london,date=today)", "is_noisy": true}
+{"input": "I need book a flight from london to rome business ticket", "output": "CMD(book,from=london,to=rome,class=business)", "is_noisy": false}
+{"input": "Romw to lnodon book a flight scheduled tomorrlow busloness ticket.", "output": "CMD(book,from=rome,to=london,date=tomorrow,class=business)", "is_noisy": true}
+{"input": "Can you get something from paris to rome leaving monday", "output": "CMD(book,from=paris,to=rome,date=monday)", "is_noisy": false}
+{"input": "Abort trip paris to rome for today", "output": "CMD(cancel,from=paris,to=rome,date=today)", "is_noisy": false}
+{"input": "i want to konw about flighf liondon to just rom?", "output": "CMD(status,from=london,to=rome)", "is_noisy": true}
+{"input": "I'd like to i want to delete my flight rome to ebrin for tkoday", "output": "CMD(cancel,from=rome,to=berlin,date=today)", "is_noisy": true}
+{"input": "Reserve a flight from paris to london", "output": "CMD(book,from=paris,to=london)", "is_noisy": false}
+{"input": "Delete trip rome to london um", "output": "CMD(cancel,from=rome,to=london)", "is_noisy": true}
+{"input": "check the stagus of so berlin to prais?", "output": "CMD(status,from=berlin,to=paris)", "is_noisy": true}
+{"input": "Give me the update on my flight from pzaris to london today?", "output": "CMD(status,from=paris,to=london,date=today)", "is_noisy": true}
+{"input": "I need reserve a ride from paris to london", "output": "CMD(book,from=paris,to=london)", "is_noisy": false}
+{"input": "I want to cancel my flight paris to berlin tomorrow.", "output": "CMD(cancel,from=paris,to=berlin,date=tomorrow)", "is_noisy": false}
+{"input": "Stop the so booking from berlin to rome mondya", "output": "CMD(cancel,from=berlin,to=rome,date=monday)", "is_noisy": true}
+{"input": "I need to book a trip to london from berlin tomorrow", "output": "CMD(book,from=berlin,to=london,date=tomorrow)", "is_noisy": false}
+{"input": "Find a trip drom teome to paris", "output": "CMD(book,from=rome,to=paris)", "is_noisy": true}
+{"input": "Cancel the booking from berlin to rome for tomorrow!", "output": "CMD(cancel,from=berlin,to=rome,date=tomorrow)", "is_noisy": false}
+{"input": "What's going on with flight berlin to rome", "output": "CMD(status,from=berlin,to=rome)", "is_noisy": false}
+{"input": "What's happening with flight berlin to london on today", "output": "CMD(status,from=berlin,to=london,date=today)", "is_noisy": false}
+{"input": "Abort my flight from london to berlin", "output": "CMD(cancel,from=london,to=berlin)", "is_noisy": false}
+{"input": "delete trip paris to london.", "output": "CMD(cancel,from=paris,to=london)", "is_noisy": true}
+{"input": "I want to remove my berlin to paris monday", "output": "CMD(cancel,from=berlin,to=paris,date=monday)", "is_noisy": true}
+{"input": "want to know about flight paris to berlin?", "output": "CMD(status,from=paris,to=berlin)", "is_noisy": true}
+{"input": "Reserve something from berlin to london", "output": "CMD(book,from=berlin,to=london)", "is_noisy": false}
+{"input": "I want to delete my flight berlin to rome", "output": "CMD(cancel,from=berlin,to=rome)", "is_noisy": false}
+{"input": "what's happening with flight berluin to paris on tomorrow?", "output": "CMD(status,from=berlin,to=paris,date=tomorrow)", "is_noisy": true}
+{"input": "Book a tcket from berlin actually to rome for mondzau IN businedss", "output": "CMD(book,from=berlin,to=rome,date=monday,class=business)", "is_noisy": true}
+{"input": "Cancel trip berlin to rome", "output": "CMD(cancel,from=berlin,to=rome)", "is_noisy": false}
+{"input": "I need find a ticket from berlin to london for tomorrow economy.", "output": "CMD(book,from=berlin,to=london,date=tomorrow,class=economy)", "is_noisy": false}
+{"input": "Stop the from rome to berlin", "output": "CMD(cancel,from=rome,to=berlin)", "is_noisy": true}
+{"input": "Cancel trip berlin to rome monday", "output": "CMD(cancel,from=berlin,to=rome,date=monday)", "is_noisy": false}
+{"input": "I need get a ticket from berlin to rome monday.", "output": "CMD(book,from=berlin,to=rome,date=monday)", "is_noisy": false}
+{"input": "Find a ride to paris from london for monday in business class", "output": "CMD(book,from=london,to=paris,date=monday,class=business)", "is_noisy": false}
+{"input": "Could you i want to know about flight rome to paris", "output": "CMD(status,from=rome,to=paris)", "is_noisy": false}
+{"input": "Tell me the status of flight paris to london today", "output": "CMD(status,from=paris,to=london,date=today)", "is_noisy": false}
+{"input": "Actually what's happening with flight paris to berlin scheduled today?", "output": "CMD(status,from=paris,to=berlin,date=today)", "is_noisy": false}
+{"input": "please um book a from pars to berlihn leaing moday economy seat", "output": "CMD(book,from=paris,to=berlin,date=monday,class=economy)", "is_noisy": true}
+{"input": "I NEED find a uh trip from london to berlin", "output": "CMD(book,from=london,to=berlin)", "is_noisy": true}
+{"input": "What's the status of my flight from london to paris?", "output": "CMD(status,from=london,to=paris)", "is_noisy": false}
+{"input": "Tell me hte status of MY flight from rome to berlin for monday?", "output": "CMD(status,from=rome,to=berlin,date=monday)", "is_noisy": true}
+{"input": "Schedule SOMETHING berlin uh to london!", "output": "CMD(book,from=berlin,to=london)", "is_noisy": true}
+{"input": "I need arrange a FLIGHT from beflin to london leavnig please tomrrow", "output": "CMD(book,from=berlin,to=london,date=tomorrow)", "is_noisy": true}
+{"input": "Any update on my flight from london to rome", "output": "CMD(status,from=london,to=rome)", "is_noisy": false}
+{"input": "Delete the booking from berlin to paris", "output": "CMD(cancel,from=berlin,to=paris)", "is_noisy": false}
+{"input": "I need fget a trip RROM berlin to london today", "output": "CMD(book,from=berlin,to=london,date=today)", "is_noisy": true}
+{"input": "I need to what's happening with flight berlin to rome today", "output": "CMD(status,from=berlin,to=rome,date=today)", "is_noisy": false}
+{"input": "Hey arrange a flight from berlin to london business ticket", "output": "CMD(book,from=berlin,to=london,class=business)", "is_noisy": false}
+{"input": "What's going on with flight paris to london", "output": "CMD(status,from=paris,to=london)", "is_noisy": false}
+{"input": "What's the status of my flight from rome to london for monday?", "output": "CMD(status,from=rome,to=london,date=monday)", "is_noisy": false}
+{"input": "I want to know about flight rome to paris?", "output": "CMD(status,from=rome,to=paris)", "is_noisy": false}
+{"input": "I want to abort my flight rome to berlin scheduled today.", "output": "CMD(cancel,from=rome,to=berlin,date=today)", "is_noisy": false}
+{"input": "Stop trip berlin to paris scheduled today.", "output": "CMD(cancel,from=berlin,to=paris,date=today)", "is_noisy": false}
+{"input": "what's the status of my flight from parsi to london leaving tomlorrow?", "output": "CMD(status,from=paris,to=london,date=tomorrow)", "is_noisy": true}
+{"input": "I want to abort my flight london to paris scheduled today", "output": "CMD(cancel,from=london,to=paris,date=today)", "is_noisy": false}
+{"input": "I need to call off the booking from paris to berlin", "output": "CMD(cancel,from=paris,to=berlin)", "is_noisy": false}
+{"input": "Remove my flight from rome to berlin.", "output": "CMD(cancel,from=rome,to=berlin)", "is_noisy": false}
+{"input": "I need to abort the booking from rome to berlin tomorrow", "output": "CMD(cancel,from=rome,to=berlin,date=tomorrow)", "is_noisy": false}
+{"input": "Berlin to london get a flight in business class", "output": "CMD(book,from=berlin,to=london,class=business)", "is_noisy": false}
+{"input": "Book please something rome to berlin ON tomorrow.", "output": "CMD(book,from=rome,to=berlin,date=tomorrow)", "is_noisy": true}
+{"input": "I need to please i want to abort my flight rome to berlin tomorrow.", "output": "CMD(cancel,from=rome,to=berlin,date=tomorrow)", "is_noisy": true}
+{"input": "Can you what's happening with flight berlin to lonon? uh", "output": "CMD(status,from=berlin,to=london)", "is_noisy": true}
+{"input": "Any update on flight rome to london?", "output": "CMD(status,from=rome,to=london)", "is_noisy": false}
+{"input": "Actually reserve something from pwris to eome in economy class!", "output": "CMD(book,from=paris,to=rome,class=economy)", "is_noisy": true}
+{"input": "Actually stop the booking from paris to berlin.", "output": "CMD(cancel,from=paris,to=berlin)", "is_noisy": false}
+{"input": "I need to want to know about flight rome to london today?", "output": "CMD(status,from=rome,to=london,date=today)", "is_noisy": true}
+{"input": "i want to what's happening with flight romse to london", "output": "CMD(status,from=rome,to=london)", "is_noisy": true}
+{"input": "I'd like to what's happening with flight berlin to london monday?", "output": "CMD(status,from=berlin,to=london,date=monday)", "is_noisy": false}
+{"input": "any update on flight um london to paris mondy?", "output": "CMD(status,from=london,to=paris,date=monday)", "is_noisy": true}
+{"input": "Paris to london reserve a flight economy ticket", "output": "CMD(book,from=paris,to=london,class=economy)", "is_noisy": false}
+{"input": "Reserve something from paris to london.", "output": "CMD(book,from=paris,to=london)", "is_noisy": false}
+{"input": "Rome to london fidh a ride for monday businss class.", "output": "CMD(book,from=rome,to=london,date=monday,class=business)", "is_noisy": true}
+{"input": "Abort booking fdom ebrlin to rmoe scheduled monday", "output": "CMD(cancel,from=berlin,to=rome,date=monday)", "is_noisy": true}
+{"input": "Get a ride from rome to berlin business ticket", "output": "CMD(book,from=rome,to=berlin,class=business)", "is_noisy": false}
+{"input": "Find a trip to paris from berljn ON today in like economy", "output": "CMD(book,from=berlin,to=paris,date=today,class=economy)", "is_noisy": true}
+{"input": "Delete trip paris to rome tomorrow!", "output": "CMD(cancel,from=paris,to=rome,date=tomorrow)", "is_noisy": false}
+{"input": "Cancel trip paris to rome leaving tomorrow", "output": "CMD(cancel,from=paris,to=rome,date=tomorrow)", "is_noisy": false}
+{"input": "I want to delete my flight from london to berlin for monday!", "output": "CMD(cancel,from=london,to=berlin,date=monday)", "is_noisy": false}
+{"input": "Find something from london to paris monday in economy class", "output": "CMD(book,from=london,to=paris,date=monday,class=economy)", "is_noisy": false}
+{"input": "I need reserve a flight from paris to berlin monday in business class", "output": "CMD(book,from=paris,to=berlin,date=monday,class=business)", "is_noisy": false}
+{"input": "Reserve a ride to london from berlin", "output": "CMD(book,from=berlin,to=london)", "is_noisy": false}
+{"input": "Stop my FLIGHT from uh rome to london", "output": "CMD(cancel,from=rome,to=london)", "is_noisy": true}
+{"input": "Remove trip london to paris on monday.", "output": "CMD(cancel,from=london,to=paris,date=monday)", "is_noisy": false}
+{"input": "Reserve a ride to rome from london!", "output": "CMD(book,from=london,to=rome)", "is_noisy": false}
+{"input": "Any update on my flight from PLEASE paris to london?", "output": "CMD(status,from=paris,to=london)", "is_noisy": true}
+{"input": "Stop my flight from london to paris!", "output": "CMD(cancel,from=london,to=paris)", "is_noisy": false}
+{"input": "I want to know about flight rome to paris leaving tomorrow?", "output": "CMD(status,from=rome,to=paris,date=tomorrow)", "is_noisy": false}
+{"input": "hi obok something rom ldon to berlin leaving tomorrow business seat", "output": "CMD(book,from=london,to=berlin,date=tomorrow,class=business)", "is_noisy": true}
+{"input": "I need to i want to know about flight berlin to paris scheduled today?", "output": "CMD(status,from=berlin,to=paris,date=today)", "is_noisy": false}
+{"input": "Abort my flight from london to rome for tomorrow!", "output": "CMD(cancel,from=london,to=rome,date=tomorrow)", "is_noisy": false}
+{"input": "I want to know about flight rome to london", "output": "CMD(status,from=rome,to=london)", "is_noisy": false}
+{"input": "WHAT'S happening with flight paris to london on tomorrow?", "output": "CMD(status,from=paris,to=london,date=tomorrow)", "is_noisy": true}
+{"input": "Arrange something form berlin actually to rome", "output": "CMD(book,from=berlin,to=rome)", "is_noisy": true}
+{"input": "Rome to paris schedule a flight business seat", "output": "CMD(book,from=rome,to=paris,class=business)", "is_noisy": false}
+{"input": "Schedule trip from rome to paris in economy class.", "output": "CMD(book,from=rome,to=paris,class=economy)", "is_noisy": true}
+{"input": "I need find a ticket from berlin to london monday", "output": "CMD(book,from=berlin,to=london,date=monday)", "is_noisy": false}
+{"input": "I want to abort my flight rome to paris for monday", "output": "CMD(cancel,from=rome,to=paris,date=monday)", "is_noisy": false}
+{"input": "Check the status of flight rome to berlin on today", "output": "CMD(status,from=rome,to=berlin,date=today)", "is_noisy": false}
+{"input": "What's happening with flight berlin to london today?", "output": "CMD(status,from=berlin,to=london,date=today)", "is_noisy": false}
+{"input": "Give me the update on my flight from rome to london scheduled monday?", "output": "CMD(status,from=rome,to=london,date=monday)", "is_noisy": false}
+{"input": "happening with flight paris to rome", "output": "CMD(status,from=paris,to=rome)", "is_noisy": true}
+{"input": "Arrange a trip to london from paris please today business ticket", "output": "CMD(book,from=paris,to=london,date=today,class=business)", "is_noisy": true}
+{"input": "Please i need schedule a flight from paris to rome on monday business!", "output": "CMD(book,from=paris,to=rome,date=monday,class=business)", "is_noisy": false}
+{"input": "i want to cancel hwey my flight rome to paris scheduled today", "output": "CMD(cancel,from=rome,to=paris,date=today)", "is_noisy": true}
+{"input": "What's happening with flight rome to london?", "output": "CMD(status,from=rome,to=london)", "is_noisy": false}
+{"input": "update on flight london to rome leaving tomorrow?", "output": "CMD(status,from=london,to=rome,date=tomorrow)", "is_noisy": true}
+{"input": "Delete the booking from paris to london", "output": "CMD(cancel,from=paris,to=london)", "is_noisy": false}
+{"input": "I need to stop the booking from rome to berlin scheduled monday", "output": "CMD(cancel,from=rome,to=berlin,date=monday)", "is_noisy": false}
+{"input": "I need to i want to delete my flight london to paris today", "output": "CMD(cancel,from=london,to=paris,date=today)", "is_noisy": false}
+{"input": "Remove my flight from rome to london today!", "output": "CMD(cancel,from=rome,to=london,date=today)", "is_noisy": false}
+{"input": "Could you abort the booking from london to paris.", "output": "CMD(cancel,from=london,to=paris)", "is_noisy": false}
+{"input": "I want to I need arrange a ride from rome uh to paris", "output": "CMD(book,from=rome,to=paris)", "is_noisy": true}
+{"input": "I'd liike to call just poff my flight from berlin to paris today", "output": "CMD(cancel,from=berlin,to=paris,date=today)", "is_noisy": true}
+{"input": "Delete my flight from london to paris leaving monday!", "output": "CMD(cancel,from=london,to=paris,date=monday)", "is_noisy": false}
+{"input": "Stop the booking from london to rome for monday", "output": "CMD(cancel,from=london,to=rome,date=monday)", "is_noisy": false}
+{"input": "I need to i want to know about flight london to paris?", "output": "CMD(status,from=london,to=paris)", "is_noisy": false}
+{"input": "Can you schedule a ride from london to paris.", "output": "CMD(book,from=london,to=paris)", "is_noisy": false}
+{"input": "Abort my flight from rome to berlin leaving tomorrow", "output": "CMD(cancel,from=rome,to=berlin,date=tomorrow)", "is_noisy": false}
+{"input": "Remove trip berlin to paris", "output": "CMD(cancel,from=berlin,to=paris)", "is_noisy": false}
+{"input": "Tell me the status of my flight from london to rome", "output": "CMD(status,from=london,to=rome)", "is_noisy": false}
+{"input": "I want to i want to call off my flight london to rome for tomorrow", "output": "CMD(cancel,from=london,to=rome,date=tomorrow)", "is_noisy": false}
+{"input": "What's happening with flight rome to paris scheduled tomorrow?", "output": "CMD(status,from=rome,to=paris,date=tomorrow)", "is_noisy": false}
+{"input": "Cancel trip paris to rome", "output": "CMD(cancel,from=paris,to=rome)", "is_noisy": false}
+{"input": "happening with flight um rpme to paris?", "output": "CMD(status,from=rome,to=paris)", "is_noisy": true}
+{"input": "Stp the booking from trome to london", "output": "CMD(cancel,from=rome,to=london)", "is_noisy": true}
+{"input": "deelte trp ome to verlin", "output": "CMD(cancel,from=rome,to=berlin)", "is_noisy": true}
+{"input": "Abort the booking from paris to berlin on today.", "output": "CMD(cancel,from=paris,to=berlin,date=today)", "is_noisy": false}
+{"input": "Delete trip london to paris", "output": "CMD(cancel,from=london,to=paris)", "is_noisy": false}
+{"input": "Schedule a flight from berlin to paris leaving tomorrow", "output": "CMD(book,from=berlin,to=paris,date=tomorrow)", "is_noisy": false}
+{"input": "What's going on with flight london to rome scheduled monday?", "output": "CMD(status,from=london,to=rome,date=monday)", "is_noisy": false}
+{"input": "Please tell me the status of flight london to paris?", "output": "CMD(status,from=london,to=paris)", "is_noisy": false}
+{"input": "i want to rome to parizs arrange a leaving tomorrow in economy class", "output": "CMD(book,from=rome,to=paris,date=tomorrow,class=economy)", "is_noisy": true}
+{"input": "Book something from rome to london", "output": "CMD(book,from=rome,to=london)", "is_noisy": false}
+{"input": "Abort the booking from berlin to paris for monday.", "output": "CMD(cancel,from=berlin,to=paris,date=monday)", "is_noisy": false}
+{"input": "Check the status of flight berlin to paris?", "output": "CMD(status,from=berlin,to=paris)", "is_noisy": false}
+{"input": "Call off the booking from london to paris", "output": "CMD(cancel,from=london,to=paris)", "is_noisy": false}
+{"input": "Stop my flight from rome to berlin monday.", "output": "CMD(cancel,from=rome,to=berlin,date=monday)", "is_noisy": false}
+{"input": "Cancel the from london UM to rome", "output": "CMD(cancel,from=london,to=rome)", "is_noisy": true}
